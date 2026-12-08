@@ -12,8 +12,12 @@
   <meta property="og:url" content="https://snackisleapp.com/faq.html">
   <meta property="og:image" content="https://snackisleapp.com/assets/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="assets/logo/favicon-32.png">
-  <link rel="stylesheet" href="assets/guides.css">
+  <link rel="icon" href="/assets/logo/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500;600&amp;family=Funnel+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -33,44 +37,106 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="wrap nav"><a class="brand" href="/"><img src="assets/logo/snack-isle-logo.png" alt="">Snack Isle</a><nav class="nav-links" aria-label="Main navigation"><a href="faq.html" aria-current="page">FAQ</a><a href="how-rankings-work.html">How rankings work</a><a href="most-rated-chips.html">Chip rankings</a></nav></header>
-  <main id="main" class="wrap">
-    <span class="eyebrow">Getting started</span>
-    <h1>Your questions about Snack Isle, answered.</h1>
-    <p class="lede">Snack Isle is a free snack rating app for iPhone and Android. Keep track of the snacks, drinks, and fast food you try, build personal rankings, make tier lists, and discover new favorites through friends and community ratings.</p>
-    <p class="meta">Updated December 7, 2026</p>
-    <nav class="toc" aria-label="On this page"><ul><li><a href="#beli">Is it like Beli for snacks?</a></li><li><a href="#letterboxd">A Letterboxd or Untappd for snacks?</a></li><li><a href="#track">Tracking and scanning snacks</a></li><li><a href="#scores">How ratings work</a></li><li><a href="#platforms">Platforms and accounts</a></li></ul></nav>
-    <h2 id="beli">Is there an app like Beli for snacks?</h2>
-    <p>Snack Isle offers personal rankings and social discovery for packaged snacks and drinks. Its founder was inspired by using Beli for restaurant rankings and wanted a similar way to remember snacks and compare favorites. Snack Isle is an independent app and is not affiliated with Beli.</p>
-    <h2 id="letterboxd">Is there a Letterboxd for snacks?</h2>
-    <p>Snack Isle works a lot like a diary for the snacks and drinks you try. Every snack you rate goes into your own ranked list on your profile, with an optional note and photo, so you keep a record of everything you've tried. You can save snacks to try later on your wishlist, sort them into Snack Drawers, and turn your ratings into a tier list to share. Follow friends to see their ratings in your Feed. Snack Isle is an independent app and is not affiliated with Letterboxd.</p>
-    <h2 id="untappd">Is there an Untappd for snacks?</h2>
-    <p>Snack Isle covers drinks as well as snacks, including soda, energy drinks, coffee, tea, juice, and sports drinks. Scan a can's or bottle's barcode to find it, rate it, and see how your friends and the community rated it. As you rate more, achievements unlock titles, profile frames, and themes, and a weekly streak counts the weeks in a row you've rated something. Snack Isle is an independent app and is not affiliated with Untappd.</p>
-    <h2 id="track">How can I keep track of snacks I've tried?</h2>
-    <p>Find a snack in Snack Isle, rate it, and compare it with things you've already tried. Your ratings build a personal ranked collection. You can leave a note to remember what you liked or didn't like, and keep a note private if you only want it for yourself.</p>
-    <p>To remember snacks you haven't tried yet, save them to your wishlist. Press and hold the wishlist button to sort snacks into Snack Drawers, your own named lists.</p>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/logo/snack-isle-logo-96.png" width="32" height="32" alt="">Snack Isle</a>
+      <nav class="site-nav" aria-label="Main"><div class="nav-drop"><a href="/#rankings">Rankings <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="drop-panel"><a href="/#rankings">Head-to-head picks<span>Tap the one you like more</span></a><a href="/how-rankings-work.html">How rankings work<span>How picks become a score</span></a></div></div><a href="/#friends">Friends</a><a href="/faq.html" aria-current="page">Questions</a><a href="/most-rated-chips.html">Chips</a></nav>
+      <a class="btn nav-cta" href="/#download">Download the app</a>
+      <details class="menu">
+        <summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</summary>
+        <nav class="menu-panel" aria-label="Main"><a href="/#rankings">Rankings</a><a href="/how-rankings-work.html">How rankings work</a><a href="/#friends">Friends</a><a href="/faq.html" aria-current="page">Questions</a><a href="/most-rated-chips.html">Chips</a><a class="btn" href="/#download">Download the app</a></nav>
+      </details>
+    </div>
+  </header>
+  <main id="main">
+    <div class="page-hero"><div class="wrap">
+      <span class="chip">Getting started</span>
+      <h1>Your questions about Snack Isle, answered.</h1>
+      <p class="lede">Snack Isle is a free snack rating app for iPhone and Android. Keep track of the snacks, drinks, and fast food you try, build personal rankings, make tier lists, and discover new favorites through friends and community ratings.</p>
+      <p class="meta">Updated December 7, 2026</p>
+    </div></div>
+    <div class="wrap layout has-toc">
+      <nav class="toc" aria-labelledby="toc-title"><h2 class="toc-title" id="toc-title">On this page</h2><ul><li><a href="#beli">Is it like Beli for snacks?</a></li><li><a href="#letterboxd">A Letterboxd or Untappd for snacks?</a></li><li><a href="#track">Tracking and scanning snacks</a></li><li><a href="#scores">How ratings work</a></li><li><a href="#platforms">Platforms and accounts</a></li></ul></nav>
+      <div>
+        <div class="qa-list">
+        <article class="qa" id="beli">
+    <h2>Is there an app like Beli for snacks?</h2>
+      <p>Snack Isle offers personal rankings and social discovery for packaged snacks and drinks. Its founder was inspired by using Beli for restaurant rankings and wanted a similar way to remember snacks and compare favorites. Snack Isle is an independent app and is not affiliated with Beli.</p>
+        </article>
+        <article class="qa" id="letterboxd">
+    <h2>Is there a Letterboxd for snacks?</h2>
+      <p>Snack Isle works a lot like a diary for the snacks and drinks you try. Every snack you rate goes into your own ranked list on your profile, with an optional note and photo, so you keep a record of everything you've tried. You can save snacks to try later on your wishlist, sort them into Snack Drawers, and turn your ratings into a tier list to share. Follow friends to see their ratings in your Feed. Snack Isle is an independent app and is not affiliated with Letterboxd.</p>
+        </article>
+        <article class="qa" id="untappd">
+    <h2>Is there an Untappd for snacks?</h2>
+      <p>Snack Isle covers drinks as well as snacks, including soda, energy drinks, coffee, tea, juice, and sports drinks. Scan a can's or bottle's barcode to find it, rate it, and see how your friends and the community rated it. As you rate more, achievements unlock titles, profile frames, and themes, and a weekly streak counts the weeks in a row you've rated something. Snack Isle is an independent app and is not affiliated with Untappd.</p>
+        </article>
+        <article class="qa" id="track">
+    <h2>How can I keep track of snacks I've tried?</h2>
+      <p>Find a snack in Snack Isle, rate it, and compare it with things you've already tried. Your ratings build a personal ranked collection. You can leave a note to remember what you liked or didn't like, and keep a note private if you only want it for yourself.</p>
+      <p>To remember snacks you haven't tried yet, save them to your wishlist. Press and hold the wishlist button to sort snacks into Snack Drawers, your own named lists.</p>
+        </article>
+        <article class="qa">
     <h2>Can I scan a barcode to see snack ratings?</h2>
-    <p>Yes. Snack Isle's barcode scanner helps you look up a product and see available community ratings. Not every product has ratings yet. Scanning identifies the product; it doesn't automatically rate it for you.</p>
+      <p>Yes. Snack Isle's barcode scanner helps you look up a product and see available community ratings. Not every product has ratings yet. Scanning identifies the product; it doesn't automatically rate it for you.</p>
+        </article>
+        <article class="qa">
     <h2>Can I make a snack tier list?</h2>
-    <p>Yes. Snack Isle can turn snacks you've rated into a tier list, placed by your own scores, and you can share it as an image. Because the tiers come from your ratings, the list grows as you try more snacks.</p>
+      <p>Yes. Snack Isle can turn snacks you've rated into a tier list, placed by your own scores, and you can share it as an image. Because the tiers come from your ratings, the list grows as you try more snacks.</p>
+        </article>
+        <article class="qa">
     <h2>What kinds of food can I rate?</h2>
-    <p>Chips, candy, chocolate, cookies, protein bars, instant noodles, frozen snacks, sauces and dips, and drinks such as soda, energy drinks, coffee, tea, and juice. Personal rankings are separated into broad categories (savory, sweet, protein, drinks, sauces and dips, and quick meals) so that comparisons stay relevant.</p>
+      <p>Chips, candy, chocolate, cookies, protein bars, instant noodles, frozen snacks, sauces and dips, and drinks such as soda, energy drinks, coffee, tea, and juice. Personal rankings are separated into broad categories (savory, sweet, protein, drinks, sauces and dips, and quick meals) so that comparisons stay relevant.</p>
+        </article>
+        <article class="qa">
     <h2>Can I rate fast food?</h2>
-    <p>Yes. You can rate menu items from fast food restaurants the same way you rate snacks: say whether you'd have it again, then compare it with things you've tried.</p>
-    <h2 id="scores">How does Snack Isle calculate my score?</h2>
-    <p>You first choose whether you'd have the snack again, only eat it if offered, or never have it again. Head-to-head comparisons then place it within that preference group and category. Its position determines its score on a 0–10 scale. You don't need to choose a star rating or invent a number yourself.</p>
-    <p><a href="how-rankings-work.html">Read how personal rankings and community scores work.</a></p>
+      <p>Yes. You can rate menu items from fast food restaurants the same way you rate snacks: say whether you'd have it again, then compare it with things you've tried.</p>
+        </article>
+        <article class="qa" id="scores">
+    <h2>How does Snack Isle calculate my score?</h2>
+      <p>You first choose whether you'd have the snack again, only eat it if offered, or never have it again. Head-to-head comparisons then place it within that preference group and category. Its position determines its score on a 0–10 scale. You don't need to choose a star rating or invent a number yourself.</p>
+      <p><a href="how-rankings-work.html">Read how personal rankings and community scores work.</a></p>
+        </article>
+        <article class="qa">
     <h2>Can I see what my friends are eating?</h2>
-    <p>Yes. Follow friends to see their ratings in your Feed, and see how closely your taste matches theirs. Community ratings also help you explore beyond the people you follow.</p>
-    <h2 id="platforms">Is Snack Isle available on iPhone and Android?</h2>
-    <p>Yes. Snack Isle is on both iPhone and Android, through the Apple App Store and Google Play, and it is free to download and use.</p>
+      <p>Yes. Follow friends to see their ratings in your Feed, and see how closely your taste matches theirs. Community ratings also help you explore beyond the people you follow.</p>
+        </article>
+        <article class="qa" id="platforms">
+    <h2>Is Snack Isle available on iPhone and Android?</h2>
+      <p>Yes. Snack Isle is on both iPhone and Android, through the Apple App Store and Google Play, and it is free to download and use.</p>
+        </article>
+        <article class="qa">
     <h2>Why do I need an account?</h2>
-    <p>Your account keeps your personal ratings associated with you across devices. Your email is used for sign-in and account recovery and is not displayed to other users. See the <a href="privacy.html">privacy policy</a> for information about public activity, data use, and account choices, and <a href="delete-account.html">how to delete your account</a>.</p>
+      <p>Your account keeps your personal ratings associated with you across devices. Your email is used for sign-in and account recovery and is not displayed to other users. See the <a href="privacy.html">privacy policy</a> for information about public activity, data use, and account choices, and <a href="delete-account.html">how to delete your account</a>.</p>
+        </article>
+        <article class="qa">
     <h2>Can I rate snacks on this website?</h2>
-    <p>Rating snacks currently takes place in the iPhone and Android apps. This website provides information about Snack Isle and selected community reports.</p>
-    <aside class="cta" aria-label="Download Snack Isle"><h2>Start with a snack you know.</h2><p>Find it in the app and begin building your list.</p><div class="downloads"><a class="button" href="https://apps.apple.com/us/app/snack-isle/id6791022824">Download for iPhone</a><a class="button" href="https://play.google.com/store/apps/details?id=com.snackisle.app">Get it for Android</a></div></aside>
-    <p>Want an example? Explore the <a href="most-rated-chips.html">20 most-rated chips on Snack Isle as of December 2026</a>.</p>
+      <p>Rating snacks currently takes place in the iPhone and Android apps. This website provides information about Snack Isle and selected community reports.</p>
+        </article>
+        </div>
+        <aside class="cta-box" aria-label="Download Snack Isle"><h2>Start with a snack you know.</h2><p>Find it in the app and begin building your list.</p><div class="downloads"><a class="btn" href="https://apps.apple.com/us/app/snack-isle/id6791022824">Download for iPhone</a><a class="btn" href="https://play.google.com/store/apps/details?id=com.snackisle.app">Get it for Android</a></div></aside>
+        <p>Want an example? Explore the <a href="most-rated-chips.html">20 most-rated chips on Snack Isle as of December 2026</a>.</p>
+      </div>
+    </div>
   </main>
-  <footer><div class="wrap"><a href="/">Snack Isle home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></div></footer>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <a class="brand" href="/"><img src="/assets/logo/snack-isle-logo-96.png" width="32" height="32" alt="">Snack Isle</a>
+          <p>Rate snacks, rank them, share the list. Free on iPhone and Android.</p>
+        </div>
+        <nav class="footer-col" aria-labelledby="f-rank"><p class="footer-title" id="f-rank">Rankings</p><ul><li><a href="/#rankings">Head to head</a></li><li><a href="/how-rankings-work.html">How rankings work</a></li></ul></nav>
+        <nav class="footer-col" aria-labelledby="f-friends"><p class="footer-title" id="f-friends">Friends</p><ul><li><a href="/#friends">Feed</a></li></ul></nav>
+        <nav class="footer-col" aria-labelledby="f-q"><p class="footer-title" id="f-q">Questions</p><ul><li><a href="/faq.html">FAQ</a></li><li><a href="/support.html">Support</a></li><li><a href="/delete-account.html">Delete your account</a></li></ul></nav>
+        <nav class="footer-col" aria-labelledby="f-chips"><p class="footer-title" id="f-chips">Chips</p><ul><li><a href="/most-rated-chips.html">Chip report</a></li></ul></nav>
+      </div>
+      <div class="footer-legal">
+        <span>&copy; 2026 Snack Isle</span>
+        <span><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a></span>
+        <span>Product names and logos are trademarks of their owners</span>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

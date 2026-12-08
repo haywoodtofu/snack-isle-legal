@@ -51,105 +51,139 @@
     "url": "https://snackisleapp.com/"
   }
   </script>
-  <link rel="icon" href="assets/logo/favicon-32.png">
+  <link rel="icon" href="/assets/logo/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root{--cream:#fff9ef;--paper:#fffdf9;--purple:#59318e;--deep:#35204f;--ink:#241b2f;--muted:#746b7b;--lilac:#eee4f5;--peach:#ffe7c8;--line:rgba(67,40,91,.11);--shadow:0 24px 70px rgba(66,38,89,.14)}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:"Plus Jakarta Sans",sans-serif;background:radial-gradient(circle at 8% 5%,#efe2f8 0,transparent 28rem),radial-gradient(circle at 92% 12%,#ffe5c8 0,transparent 30rem),var(--cream);-webkit-font-smoothing:antialiased}a{color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
-    nav{height:78px;display:flex;align-items:center;justify-content:space-between;position:relative;z-index:5}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--purple);font:700 21px "Quicksand",sans-serif}.brand img{width:34px;height:34px}.navlinks{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:600}.navlinks a{text-decoration:none}.navlinks .download{padding:11px 18px;color:white;background:var(--purple);border-radius:999px;box-shadow:0 8px 20px rgba(89,49,142,.22)}
-    .hero{min-height:680px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:72px;padding:44px 0 84px}.kicker{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border:1px solid rgba(89,49,142,.13);border-radius:999px;background:rgba(255,255,255,.58);color:var(--purple);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}.kicker:before{content:"";width:7px;height:7px;border-radius:50%;background:#f7ad32;box-shadow:0 0 0 4px rgba(247,173,50,.16)}h1,h2,h3{font-family:"Quicksand",sans-serif}h1{margin:20px 0 18px;color:var(--deep);font-size:clamp(48px,5.4vw,72px);line-height:.98;letter-spacing:-.045em;text-wrap:balance}.accent{color:var(--purple)}.lede{max-width:550px;margin:0 0 30px;color:var(--muted);font-size:18px;line-height:1.65}.actions{display:flex;gap:12px;flex-wrap:wrap}.store-stack{display:flex;flex-direction:column;align-items:stretch;gap:12px;width:min(100%,340px)}.store-button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:0 26px;border:0;border-radius:10px;color:#fff;text-decoration:none;font-size:16px;font-weight:600;font-family:inherit;cursor:pointer}.store-button svg{width:19px;height:19px;flex:none}.store-button.apple{background:#000}.store-button.android{background:var(--purple);border:1.5px solid var(--purple)}
-    .store-stack{gap:0}
-    .store-badge{display:block;align-self:center;width:min(100%,230px);border-radius:10px}.store-badge img{display:block;width:100%;height:auto}.store-badge:focus-visible{outline:3px solid #f7ad32;outline-offset:3px}
-    /* Both badges are about 200px visibly wide. Google's PNG includes clear
-       space; share that spacing between badges rather than doubling it. */
-    .store-badge.apple-badge{width:min(100%,200px);padding:17px 0 2px}
-    /* Hero only: equal visible heights, accounting for Google's PNG padding. */
-    .hero .store-stack{--badge-height:clamp(40px,12vw,52px);flex-direction:row;align-items:center;justify-content:center;width:min(100%,400px);gap:0}
-    .hero .store-badge{flex:none;width:calc(var(--badge-height) * 3.845238);padding:0}
-    .hero .store-badge.apple-badge{width:calc(var(--badge-height) * 2.991602);padding:calc(var(--badge-height) * .25) 0}
-    .visual{position:relative;min-height:580px}.glow{position:absolute;inset:7% 1% 2%;border-radius:48% 52% 43% 57%;background:linear-gradient(145deg,#d9c5ef,#ffdba8);filter:saturate(.8);transform:rotate(-3deg)}.phone{position:absolute;z-index:2;width:290px;left:50%;top:0;transform:translateX(-50%) rotate(2deg);border-radius:42px;box-shadow:var(--shadow);border:8px solid #1c1720}.float{position:absolute;z-index:3;padding:14px 16px;border:1px solid rgba(255,255,255,.7);border-radius:19px;background:rgba(255,255,255,.82);backdrop-filter:blur(14px);box-shadow:0 16px 40px rgba(55,34,72,.14)}.float strong{display:block;color:var(--deep);font:700 15px "Quicksand"}.float span{font-size:12px;color:var(--muted)}.score{left:0;top:110px}.score b{display:block;color:#3e9a6e;font-size:27px;margin-top:4px}.friends{right:0;top:330px}.friends .avatars{display:flex;margin-top:9px}.friends i{width:29px;height:29px;margin-left:-5px;border:2px solid white;border-radius:50%;background:linear-gradient(135deg,#b992d5,#f2ad72)}.friends i:first-child{margin-left:0}.rank{left:8%;bottom:12px}.rank em{color:#f0a61e;font-style:normal}
-    section{padding:92px 0}.section-head{text-align:center;max-width:690px;margin:0 auto 42px}.eyebrow{color:var(--purple);font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}.section-head h2,.feature-copy h2,.cta h2{font-size:clamp(32px,4vw,48px);line-height:1.08;letter-spacing:-.03em;color:var(--deep);margin:12px 0}.section-head p,.feature-copy p,.cta p{color:var(--muted);line-height:1.7}
-    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{padding:28px;border:1px solid var(--line);border-radius:24px;background:rgba(255,255,255,.58);box-shadow:0 12px 30px rgba(55,34,72,.06)}.icon{width:44px;height:44px;flex:none;display:grid;place-items:center;border-radius:14px;background:var(--lilac);color:var(--purple);font-size:20px}.icon svg{display:block;width:22px;height:22px}.step-head{display:flex;align-items:center;gap:13px;margin-bottom:12px}.step h3{font-size:22px;margin:0}.step p{margin:0;color:var(--muted);font-size:14px;line-height:1.65}
-    .feature{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:90px}.feature.reverse{grid-template-columns:1.1fr .9fr}.feature.reverse .feature-art{order:2}.feature-art{position:relative;display:grid;place-items:center;min-height:560px;border-radius:38px;background:linear-gradient(145deg,#eee4f6,#ffead0);overflow:hidden}.feature-art img{width:285px;border-radius:35px;border:7px solid #1b1720;box-shadow:var(--shadow);transform:rotate(-2deg)}.feature.reverse img{transform:rotate(2deg)}.feature-copy{max-width:480px}.feature-copy h2{font-size:43px}.checklist{display:grid;gap:13px;margin-top:24px}.check{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:600}.check:before{content:"✓";display:grid;place-items:center;width:25px;height:25px;border-radius:50%;background:var(--lilac);color:var(--purple)}
-    .cta{margin:70px auto 84px;padding:62px 30px;text-align:center;border-radius:36px;background:linear-gradient(135deg,var(--deep),var(--purple));color:#fff;box-shadow:0 25px 70px rgba(55,32,79,.25)}.cta h2{color:#fff;margin-top:0}.cta p{color:rgba(255,255,255,.76);margin:0 0 25px}.cta .store-stack{margin:0 auto}.cta .store-button.android{box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
-    .founder-stories{padding-top:0}.founder-stories .section-head{margin-bottom:28px}.founder-stories h2{font-size:32px}.story-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}.story-card{padding:26px;border:1px solid var(--line);border-radius:24px;background:var(--paper)}.story-card h3{margin:10px 0 12px;font-size:22px;line-height:1.35;color:var(--deep)}.story-card a{text-decoration-thickness:1px;text-underline-offset:4px}.story-card a:hover{color:var(--purple)}.story-card a:focus-visible{outline:2px solid var(--purple);outline-offset:4px}.story-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.65}
-    footer{padding:24px 0 42px;border-top:1px solid var(--line)}.footer-row{display:flex;justify-content:space-between;align-items:center}.footer-links{display:flex;gap:20px;font-size:13px;color:var(--muted)}.footer-links a{text-decoration:none}
-    @media(max-width:860px){.navlinks>a:not(.download){display:none}.hero,.feature,.feature.reverse{grid-template-columns:1fr;gap:44px}.hero{padding-top:28px;text-align:center}.hero .actions{justify-content:center}.hero .store-stack{margin:0 auto}.visual{min-height:520px}.feature.reverse .feature-art{order:0}.feature-copy{max-width:none}.steps{grid-template-columns:1fr}.feature-art{min-height:500px}.float{transform:scale(.88)}.score{left:0}.friends{right:0}}
-    @media(max-width:540px){.wrap{width:min(100% - 28px,1120px)}nav{height:66px}.hero{padding-bottom:48px}h1{font-size:45px}.lede{font-size:16px}.visual{min-height:450px}.phone{width:235px}.float{max-width:135px;padding:11px}.score{top:80px}.friends{top:280px}.rank{bottom:0}.feature-art{min-height:430px}.feature-art img{width:235px}.feature-copy h2{font-size:35px}section{padding:65px 0}.footer-row{flex-direction:column;gap:20px}.actions .button{width:100%}}
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500;600&amp;family=Funnel+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
 </head>
-<body id="top">
-  <nav class="wrap">
-    <a class="brand" href="#top"><img src="assets/logo/snack-isle-logo.png" alt="">Snack Isle</a>
-    <div class="navlinks"><a href="#how">How it works</a><a href="faq.html">FAQ</a><a class="download" href="#download">Get the app</a></div>
-  </nav>
+<body class="home" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/logo/snack-isle-logo-96.png" width="32" height="32" alt="">Snack Isle</a>
+      <nav class="site-nav" aria-label="Main"><div class="nav-drop"><a href="/#rankings">Rankings <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="drop-panel"><a href="/#rankings">Head-to-head picks<span>Tap the one you like more</span></a><a href="/how-rankings-work.html">How rankings work<span>How picks become a score</span></a></div></div><a href="/#friends">Friends</a><a href="/faq.html">Questions</a><a href="/most-rated-chips.html">Chips</a></nav>
+      <a class="btn nav-cta" href="/#download">Download the app</a>
+      <details class="menu">
+        <summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</summary>
+        <nav class="menu-panel" aria-label="Main"><a href="/#rankings">Rankings</a><a href="/how-rankings-work.html">How rankings work</a><a href="/#friends">Friends</a><a href="/faq.html">Questions</a><a href="/most-rated-chips.html">Chips</a><a class="btn" href="/#download">Download the app</a></nav>
+      </details>
+    </div>
+  </header>
 
-  <main>
-    <header class="hero wrap">
-      <div>
-        <span class="kicker">Now on iOS and Android</span>
-        <h1>Rate, rank, and <span class="accent">discover snacks.</span></h1>
-        <p class="lede">Snack Isle is the snack rating app for tracking everything you try. Rate and rank snacks, scan barcodes to see community ratings, discover new favorites, and compare your taste with friends.</p>
-        <div class="store-stack" id="download">
-          <a class="store-badge apple-badge" href="https://apps.apple.com/us/app/snack-isle/id6791022824"><img src="assets/logo/app-store-badge-en.svg" width="120" height="40" alt="Download on the App Store"></a>
-          <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.snackisle.app"><img src="assets/logo/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play"></a>
-        </div>
-      </div>
-      <div class="visual" aria-label="Snack Isle app preview">
-        <div class="glow"></div>
-        <img class="phone" src="assets/screenshots/screenshot-1.jpg" alt="Snack Isle snack rating screen">
-        <div class="float score"><strong>Your score</strong><b>9.0</b><span>Top 8% of your list</span></div>
-        <div class="float friends"><strong>Friends agree</strong><span>Average score 8.8</span><div class="avatars"><i></i><i></i><i></i></div></div>
-        <div class="float rank"><strong><em>#12</em> overall</strong><span>Moving up your ranking</span></div>
-      </div>
-    </header>
-
-    <section id="how">
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-h">
       <div class="wrap">
-        <div class="section-head"><span class="eyebrow">How it works</span><h2>A better way to remember what you love.</h2><p>From the store shelf to your personal rankings in three quick steps.</p></div>
-        <div class="steps">
-          <article class="step"><div class="step-head"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" aria-hidden="true"><path d="M3 6v12M12 6v12M21 6v12" stroke-width="2.4"/><path d="M7.5 6v12M16.5 6v12" stroke-width="1.3"/></svg></div><h3>Scan a snack</h3></div><p>Use the barcode scanner to find a snack and see ratings from friends and the community.</p></article>
-          <article class="step"><div class="step-head"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.1l2.7 5.47 6.04.88-4.37 4.26 1.03 6.01L12 16.83l-5.4 2.89 1.03-6.01-4.37-4.26 6.04-.88z"/></svg></div><h3>Build your ranking</h3></div><p>Compare snacks head to head to build a personal ranked collection that reflects your real taste.</p></article>
-          <article class="step"><div class="step-head"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.6v13.2"/><path d="M8 6.6 12 2.6l4 4"/><path d="M7.4 9.8H5.6A1.6 1.6 0 0 0 4 11.4v8.4a1.6 1.6 0 0 0 1.6 1.6h12.8a1.6 1.6 0 0 0 1.6-1.6v-8.4a1.6 1.6 0 0 0-1.6-1.6h-1.8"/></svg></div><h3>Share your taste</h3></div><p>Follow friends, compare ratings, and discover snacks through people whose taste you trust.</p></article>
+        <span class="chip">Free on iPhone and Android</span>
+        <h1 id="hero-h">Snack rating app for <span class="accent">you and friends</span></h1>
+        <p class="hero-lead">Scan a barcode, say whether you'd have it again, then pick between two snacks. Snack Isle turns those picks into your own list, scored 0 to 10.</p>
+        <div class="stores" id="download">
+          <a href="https://apps.apple.com/us/app/snack-isle/id6791022824"><img src="/assets/logo/app-store-badge-en.svg" width="120" height="40" alt="Download on the App Store"></a>
+          <a href="https://play.google.com/store/apps/details?id=com.snackisle.app"><img class="gp" src="/assets/logo/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play"></a>
+        </div>
+        <div class="window" role="img" aria-label="Three Snack Isle screens: the friends feed, a snack's scores and a head-to-head pick">
+          <svg class="dunes" viewBox="0 0 1200 360" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 150 C180 90 330 120 470 150 S760 80 930 110 1120 160 1200 130 V360 H0Z" fill="#b9a2da" opacity=".55"/>
+            <path d="M0 210 C150 160 300 150 450 190 S720 250 860 200 1080 140 1200 180 V360 H0Z" fill="#e2b98f" opacity=".85"/>
+            <path d="M0 270 C200 230 360 250 520 280 S820 300 980 260 1140 250 1200 270 V360 H0Z" fill="#d39f74"/>
+          </svg>
+          <div class="phones" aria-hidden="true">
+            <div class="device"><picture><source srcset="/assets/screenshots/screenshot-3.webp" type="image/webp"><img src="/assets/screenshots/screenshot-3.jpg" width="700" height="1515" alt="" fetchpriority="high"></picture></div>
+            <div class="device"><picture><source srcset="/assets/screenshots/screenshot-1.webp" type="image/webp"><img src="/assets/screenshots/screenshot-1.jpg" width="700" height="1515" alt="" fetchpriority="high"></picture></div>
+            <div class="device"><picture><source srcset="/assets/screenshots/screenshot-2.webp" type="image/webp"><img src="/assets/screenshots/screenshot-2.jpg" width="700" height="1515" alt="" fetchpriority="high"></picture></div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="features">
-      <div class="wrap feature">
-        <div class="feature-art"><img src="assets/screenshots/screenshot-2.jpg" alt="Snack Isle head to head snack comparison"></div>
-        <div class="feature-copy"><span class="eyebrow">Rankings that mean something</span><h2>Your taste, sorted properly.</h2><p>Snack Isle uses quick head-to-head choices to turn every rating into a personal snack ranking. No more giving everything a ten and forgetting what was actually best.</p><div class="checklist"><div class="check">Fast snack comparisons</div><div class="check">Every rating joins your snack history and ranked collection</div><div class="check">Community scores for context</div></div></div>
+    <section id="rankings" aria-labelledby="rankings-h">
+      <div class="wrap split">
+        <div>
+          <h2 id="rankings-h">Snack Isle rankings from head&#8209;to&#8209;head picks</h2>
+          <p class="t-lead">First say whether you'd have it again, only if offered, or never. Then tap the one you like more, pair by pair. Its place in your list sets its score.</p>
+          <ul class="rows">
+            <li><span>Scores from 0 to 10, set by position</span></li>
+            <li><span>Separate lists for savory, sweet, drinks and more</span></li>
+            <li><span>Skip a pair when you can't decide</span></li>
+            <li><span>Fast food menu items ranked the same way</span></li>
+          </ul>
+          <a class="link" href="/how-rankings-work.html">How rankings and scores work</a>
+        </div>
+        <div class="duel" role="img" aria-label="Snack Isle's head-to-head pick: Maple Leaf Cookies from Trader Joe's against Pumpkin Spice Pocky, with Maple Leaf Cookies sliding into place in a ranked list">
+          <picture><source srcset="/assets/duel/ranking-panel.webp" type="image/webp"><img class="duel-panel" src="/assets/duel/ranking-panel.png" width="899" height="664" loading="lazy" decoding="async" alt=""></picture>
+          <picture><source srcset="/assets/duel/card-maple-leaf-cookies.webp" type="image/webp"><img class="duel-card left" src="/assets/duel/card-maple-leaf-cookies.png" width="560" height="589" loading="lazy" decoding="async" alt=""></picture>
+          <span class="vs" aria-hidden="true">vs</span>
+          <picture><source srcset="/assets/duel/card-pocky-pumpkin-spice.webp" type="image/webp"><img class="duel-card right" src="/assets/duel/card-pocky-pumpkin-spice.png" width="520" height="557" loading="lazy" decoding="async" alt=""></picture>
+        </div>
       </div>
     </section>
 
-    <section>
-      <div class="wrap feature reverse">
-        <div class="feature-art"><img src="assets/screenshots/screenshot-3.jpg" alt="Snack Isle friends feed"></div>
-        <div class="feature-copy"><span class="eyebrow">Snack discovery</span><h2>Good snacks are better shared.</h2><p>Follow friends, compare snack ratings, and find highly rated chips, candy, cookies, chocolate, drinks, and more through people whose taste you trust.</p><div class="checklist"><div class="check">Friends' ratings in one feed</div><div class="check">Community favorites worth trying</div><div class="check">New finds across every snack aisle</div></div></div>
-      </div>
-    </section>
-
-    <section id="android" class="wrap cta">
-      <h2>Ready to find something delicious?</h2>
-      <p>Snack Isle is free on iPhone and Android.</p>
-      <div class="store-stack">
-        <a class="store-badge apple-badge" href="https://apps.apple.com/us/app/snack-isle/id6791022824"><img src="assets/logo/app-store-badge-en.svg" width="120" height="40" alt="Download on the App Store"></a>
-        <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.snackisle.app"><img src="assets/logo/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play"></a>
-      </div>
-    </section>
-    <section class="founder-stories" aria-labelledby="guides-heading">
+    <section class="band" id="friends" aria-labelledby="friends-h">
       <div class="wrap">
-        <div class="section-head"><span class="eyebrow">Explore Snack Isle</span><h2 id="guides-heading">A little context for your next snack.</h2><p>Get to know the app, understand the scores, and explore a snapshot of community favorites.</p></div>
-        <div class="story-grid">
-          <article class="story-card"><span class="eyebrow">Getting started</span><h3><a href="faq.html">Your Snack Isle questions, answered</a></h3><p>Barcode scanning, tracking snacks and drinks, tier lists, fast food, and getting started on iPhone and Android.</p></article>
-          <article class="story-card"><span class="eyebrow">The rating method</span><h3><a href="how-rankings-work.html">How rankings and scores work</a></h3><p>How your preferences and head-to-head comparisons become a personal ranked list.</p></article>
-          <article class="story-card"><span class="eyebrow">Community report, December 2026</span><h3><a href="most-rated-chips.html">20 most-rated chips on Snack Isle</a></h3><p>Community scores from 231 people, how many rated each chip, and how to read the numbers.</p></article>
+        <div class="section-head">
+          <h2 id="friends-h">Your friends' ratings in one feed</h2>
+          <p>Follow friends to see what they rated, the notes they left and how closely your taste matches theirs.</p>
+        </div>
+        <div class="cards">
+          <article class="feature-card">
+            <h3>A feed of friends' ratings</h3>
+            <p>Each post carries the snack, its brand, the score and any note.</p>
+            <div class="crop"><div class="device"><picture><source srcset="/assets/screenshots/screenshot-3.webp" type="image/webp"><img src="/assets/screenshots/screenshot-3.jpg" width="700" height="1515" loading="lazy" decoding="async" alt="The Snack Isle feed with friends' ratings of coconut water and Turtle Chips"></picture></div></div>
+          </article>
+          <article class="feature-card">
+            <h3>Three scores on every snack page</h3>
+            <p>Your score, the community's and your friends', each with its count.</p>
+            <div class="crop low"><div class="device"><picture><source srcset="/assets/screenshots/screenshot-1.webp" type="image/webp"><img src="/assets/screenshots/screenshot-1.jpg" width="700" height="1515" loading="lazy" decoding="async" alt="Pretzel M&amp;M's in Snack Isle with your score 9.0, community 8.5 and friends 8.8"></picture></div></div>
+          </article>
         </div>
       </div>
     </section>
-    <section class="founder-stories" aria-labelledby="founder-heading">
+
+    <section id="questions" aria-labelledby="faq-h">
+      <div class="wrap split">
+        <div>
+          <h2 id="faq-h">Questions</h2>
+          <p class="t-lead">What people ask before they download.</p>
+          <a class="link" href="/faq.html">Read all the questions</a>
+        </div>
+        <div class="qs">
+          <div class="q"><h3>Is Snack Isle free?</h3><p>Yes. It is free to download and use on iPhone and Android.</p></div>
+          <div class="q"><h3>Can I scan a barcode to see ratings?</h3><p>Yes. The scanner finds the product and shows community ratings where there are some.</p></div>
+          <div class="q"><h3>Which snacks and drinks can I rate?</h3><p>Chips, candy, chocolate, cookies, protein bars, noodles, dips, drinks and fast food menu items.</p></div>
+          <div class="q"><h3>Can I rate snacks on this website?</h3><p>No. Rating happens in the iPhone and Android apps.</p></div>
+          <div class="q"><h3>Does Snack Isle make tier lists?</h3><p>Yes. It sorts your rated snacks into tiers by your scores, ready to share as an image.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="chips" aria-labelledby="chips-h">
+      <div class="wrap split">
+        <div>
+          <h2 id="chips-h" class="chips-h">Most-rated chips. <span class="muted">December 7, 2026.</span></h2>
+          <p class="t-lead">By that evening, 231 people had made 2,272 ratings of savory chips. Here are the chips the most people rated.</p>
+          <div class="btn-row"><a class="btn" href="/most-rated-chips.html">See all 20 chips</a><a class="btn secondary" href="#get">Add your chip ratings</a></div>
+        </div>
+        <div class="chip-panel">
+          <p class="panel-label">Savory chips, most rated</p>
+          <ol class="chip-rows">
+            <li><img class="thumb" src="/assets/chips/doritos-nacho-cheese.webp" width="112" height="112" loading="lazy" decoding="async" alt=""><span class="name">Doritos Nacho Cheese</span><span class="val">7.5 from 106 people</span></li>
+            <li><img class="thumb" src="/assets/chips/doritos-cool-ranch.webp" width="112" height="112" loading="lazy" decoding="async" alt=""><span class="name">Doritos Cool Ranch</span><span class="val">7.6 from 103 people</span></li>
+            <li><img class="thumb" src="/assets/chips/lays-classic.webp" width="112" height="112" loading="lazy" decoding="async" alt=""><span class="name">Lay's Classic</span><span class="val">6.5 from 103 people</span></li>
+            <li><img class="thumb" src="/assets/chips/cheetos-crunchy.webp" width="112" height="112" loading="lazy" decoding="async" alt=""><span class="name">Cheetos Crunchy</span><span class="val">7.3 from 85 people</span></li>
+            <li><img class="thumb" src="/assets/chips/cheetos-puffs.webp" width="112" height="112" loading="lazy" decoding="async" alt=""><span class="name">Cheetos Puffs</span><span class="val">6.7 from 78 people</span></li>
+            <li><img class="thumb" src="/assets/chips/pringles-original.webp" width="112" height="112" loading="lazy" decoding="async" alt=""><span class="name">Pringles Original</span><span class="val">6.5 from 74 people</span></li>
+            <li><img class="thumb" src="/assets/chips/lays-barbecue.webp" width="112" height="112" loading="lazy" decoding="async" alt=""><span class="name">Lay's Barbecue</span><span class="val">7.3 from 67 people</span></li>
+            <li><img class="thumb" src="/assets/chips/lays-sour-cream-onion.webp" width="112" height="112" loading="lazy" decoding="async" alt=""><span class="name">Lay's Sour Cream &amp; Onion</span><span class="val">7.2 from 67 people</span></li>
+            <li><img class="thumb" src="/assets/chips/takis-fuego.webp" width="112" height="112" loading="lazy" decoding="async" alt=""><span class="name">Takis Fuego</span><span class="val">6.3 from 61 people</span></li>
+            <li><img class="thumb" src="/assets/chips/lays-salt-vinegar.webp" width="112" height="112" loading="lazy" decoding="async" alt=""><span class="name">Lay's Salt &amp; Vinegar</span><span class="val">7.0 from 53 people</span></li>
+          </ol>
+          <p class="credit">Pringles photo: <a href="https://world.openfoodfacts.org/">Open Food Facts</a>, CC BY-SA.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="founder" aria-labelledby="founder-heading">
       <div class="wrap">
         <div class="section-head"><h2 id="founder-heading">From the founder</h2><p>The story behind Snack Isle and the choices that went into building it.</p></div>
         <div class="story-grid">
@@ -166,9 +200,55 @@
         </div>
       </div>
     </section>
+
+    <div class="wrap closing" id="get">
+      <h2>Download the app for your phone</h2>
+      <p>Free on the App Store and Google Play.</p>
+      <div class="stores">
+        <a href="https://apps.apple.com/us/app/snack-isle/id6791022824"><img src="/assets/logo/app-store-badge-en.svg" width="120" height="40" loading="lazy" alt="Download on the App Store"></a>
+        <a href="https://play.google.com/store/apps/details?id=com.snackisle.app"><img class="gp" src="/assets/logo/google-play-badge-en.png" width="646" height="250" loading="lazy" alt="Get it on Google Play"></a>
+      </div>
+    </div>
   </main>
 
-  <footer><div class="wrap footer-row"><a class="brand" href="#top"><img src="assets/logo/snack-isle-logo.png" alt="">Snack Isle</a><div class="footer-links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></div></div></footer>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <a class="brand" href="/"><img src="/assets/logo/snack-isle-logo-96.png" width="32" height="32" alt="">Snack Isle</a>
+          <p>Rate snacks, rank them, share the list. Free on iPhone and Android.</p>
+        </div>
+        <nav class="footer-col" aria-labelledby="f-rank"><p class="footer-title" id="f-rank">Rankings</p><ul><li><a href="/#rankings">Head to head</a></li><li><a href="/how-rankings-work.html">How rankings work</a></li></ul></nav>
+        <nav class="footer-col" aria-labelledby="f-friends"><p class="footer-title" id="f-friends">Friends</p><ul><li><a href="/#friends">Feed</a></li></ul></nav>
+        <nav class="footer-col" aria-labelledby="f-q"><p class="footer-title" id="f-q">Questions</p><ul><li><a href="/faq.html">FAQ</a></li><li><a href="/support.html">Support</a></li><li><a href="/delete-account.html">Delete your account</a></li></ul></nav>
+        <nav class="footer-col" aria-labelledby="f-chips"><p class="footer-title" id="f-chips">Chips</p><ul><li><a href="/most-rated-chips.html">Chip report</a></li></ul></nav>
+      </div>
+      <div class="footer-legal">
+        <span>&copy; 2026 Snack Isle</span>
+        <span><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a></span>
+        <span>Product names and logos are trademarks of their owners</span>
+      </div>
+    </div>
+  </footer>
 
+  <div class="get-bar" id="get-bar"><a class="btn" id="get-bar-link" href="#get">Download the app</a></div>
+  <script>
+    // Phone download bar: send the button to the visitor's own store, and
+    // hide the bar while store badges are already on screen.
+    (function () {
+      var bar = document.getElementById("get-bar");
+      var link = document.getElementById("get-bar-link");
+      var ua = navigator.userAgent;
+      if (/android/i.test(ua)) link.href = "https://play.google.com/store/apps/details?id=com.snackisle.app";
+      else if (/iphone|ipad|ipod/i.test(ua)) link.href = "https://apps.apple.com/us/app/snack-isle/id6791022824";
+      if (!("IntersectionObserver" in window)) return;
+      var visible = new Set();
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { e.isIntersecting ? visible.add(e.target) : visible.delete(e.target); });
+        bar.classList.toggle("is-hidden", visible.size > 0);
+      });
+      ["download", "get"].forEach(function (id) { var el = document.getElementById(id); if (el) io.observe(el); });
+    })();
+  </script>
 </body>
 </html>

@@ -12,8 +12,12 @@
   <meta property="og:url" content="https://snackisleapp.com/how-rankings-work.html">
   <meta property="og:image" content="https://snackisleapp.com/assets/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="assets/logo/favicon-32.png">
-  <link rel="stylesheet" href="assets/guides.css">
+  <link rel="icon" href="/assets/logo/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500;600&amp;family=Funnel+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -40,33 +44,67 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="wrap nav"><a class="brand" href="/"><img src="assets/logo/snack-isle-logo.png" alt="">Snack Isle</a><nav class="nav-links" aria-label="Main navigation"><a href="faq.html">FAQ</a><a href="how-rankings-work.html" aria-current="page">How rankings work</a><a href="most-rated-chips.html">Chip rankings</a></nav></header>
-  <main id="main" class="wrap">
-    <span class="eyebrow">The rating method</span>
-    <h1>How Snack Isle rankings and scores work.</h1>
-    <p class="lede">Snack Isle turns your preferences and head-to-head comparisons into a personal ranked list. A snack's score comes from where it sits in that list.</p>
-    <p class="meta">By Snack Isle · Updated December 7, 2026</p>
-    <h2>1. Start with whether you'd have it again.</h2>
-    <p>The app asks, “Will you snack on this again?” Your answer places the snack into one of three preference groups:</p>
-    <div class="table-scroll"><table><caption>Personal score ranges by preference</caption><thead><tr><th scope="col">Your answer</th><th scope="col">Score range</th></tr></thead><tbody><tr><th scope="row">Yes!</th><td class="num">7.0–10.0</td></tr><tr><th scope="row">Only if offered</th><td class="num">3.0–6.9</td></tr><tr><th scope="row">Never again</th><td class="num">0.0–2.9</td></tr></tbody></table></div>
-    <h2>2. Compare it with snacks you've already rated.</h2>
-    <p>Head-to-head choices help place the snack among others in the same preference group and broad category. Instead of deciding whether something deserves a 7.8 or an 8.2, you decide which of two snacks you prefer.</p>
-    <p>The broad ranking categories are savory, sweet, protein, drinks, sauces and dips, and quick meals. Each has its own ranking, so a drink doesn't compete for a place on your savory-snack list. Fast food menu items are rated the same way.</p>
-    <h2>3. Its position determines the score.</h2>
-    <p>Within each preference group and category, scores are distributed from the top to the bottom of that group's range. Scores are shown to one decimal place.</p>
-    <aside class="note"><p><strong>For example:</strong> if you have three savory snacks in “Yes!”, their scores are 10.0, 8.5, and 7.0 from first to third. If there is only one snack in that group, it receives the top score in the range.</p><p>That first 10.0 means it is currently first in your list. It is not a claim that the snack is objectively perfect.</p></aside>
-    <p>The tier lists you make in the app use these same scores to place each snack.</p>
-    <h2>Why can my scores change?</h2>
-    <p>Adding, removing, or reordering ratings changes the positions or size of a preference group. Scores can therefore change as your list grows, even if your opinion of a particular snack hasn't changed.</p>
-    <h2>Personal scores and community scores answer different questions.</h2>
-    <p>Your personal score reflects a snack's place in your own preferences. A community score summarizes ratings contributed by users. It can help you decide what to explore, but it doesn't predict exactly how you will feel about a snack.</p>
-    <p>Always consider the rating count alongside the score. A result based on a handful of ratings may change substantially as more people contribute. Snack Isle users are a self-selected community, not a representative survey of all snack buyers.</p>
-    <h2>“Most rated” doesn't mean “highest rated.”</h2>
-    <p>A most-rated list sorts by the number of ratings. A highest-rated list sorts by score. A familiar snack can attract lots of ratings without earning the highest score, while a less familiar snack may have a high score from a smaller group.</p>
-    <p>See this distinction in the <a href="most-rated-chips.html">December 2026 chip ratings snapshot</a>, which is ordered by rating count.</p>
-    <aside class="cta"><h2>Build a list that reflects your taste.</h2><p>Snack Isle is free on iPhone and Android.</p><div class="downloads"><a class="button" href="https://apps.apple.com/us/app/snack-isle/id6791022824">Download for iPhone</a><a class="button" href="https://play.google.com/store/apps/details?id=com.snackisle.app">Get it for Android</a></div></aside>
-    <p><a href="faq.html">More questions? Read the Snack Isle FAQ.</a></p>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/logo/snack-isle-logo-96.png" width="32" height="32" alt="">Snack Isle</a>
+      <nav class="site-nav" aria-label="Main"><div class="nav-drop"><a href="/#rankings">Rankings <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="drop-panel"><a href="/#rankings">Head-to-head picks<span>Tap the one you like more</span></a><a href="/how-rankings-work.html" aria-current="page">How rankings work<span>How picks become a score</span></a></div></div><a href="/#friends">Friends</a><a href="/faq.html">Questions</a><a href="/most-rated-chips.html">Chips</a></nav>
+      <a class="btn nav-cta" href="/#download">Download the app</a>
+      <details class="menu">
+        <summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</summary>
+        <nav class="menu-panel" aria-label="Main"><a href="/#rankings">Rankings</a><a href="/how-rankings-work.html" aria-current="page">How rankings work</a><a href="/#friends">Friends</a><a href="/faq.html">Questions</a><a href="/most-rated-chips.html">Chips</a><a class="btn" href="/#download">Download the app</a></nav>
+      </details>
+    </div>
+  </header>
+  <main id="main">
+    <div class="page-hero"><div class="wrap">
+      <span class="chip">The rating method</span>
+      <h1>How Snack Isle rankings and scores work.</h1>
+      <p class="lede">Snack Isle turns your preferences and head-to-head comparisons into a personal ranked list. A snack's score comes from where it sits in that list.</p>
+      <p class="meta">By Snack Isle · Updated December 7, 2026</p>
+    </div></div>
+    <div class="wrap layout narrow">
+      <article class="card prose">
+        <h2>1. Start with whether you'd have it again.</h2>
+        <p>The app asks, “Will you snack on this again?” Your answer places the snack into one of three preference groups:</p>
+        <div class="table-scroll"><table><caption>Personal score ranges by preference</caption><thead><tr><th scope="col">Your answer</th><th scope="col">Score range</th></tr></thead><tbody><tr><th scope="row">Yes!</th><td class="num">7.0–10.0</td></tr><tr><th scope="row">Only if offered</th><td class="num">3.0–6.9</td></tr><tr><th scope="row">Never again</th><td class="num">0.0–2.9</td></tr></tbody></table></div>
+        <h2>2. Compare it with snacks you've already rated.</h2>
+        <p>Head-to-head choices help place the snack among others in the same preference group and broad category. Instead of deciding whether something deserves a 7.8 or an 8.2, you decide which of two snacks you prefer.</p>
+        <p>The broad ranking categories are savory, sweet, protein, drinks, sauces and dips, and quick meals. Each has its own ranking, so a drink doesn't compete for a place on your savory-snack list. Fast food menu items are rated the same way.</p>
+        <h2>3. Its position determines the score.</h2>
+        <p>Within each preference group and category, scores are distributed from the top to the bottom of that group's range. Scores are shown to one decimal place.</p>
+        <aside class="note"><p><strong>For example:</strong> if you have three savory snacks in “Yes!”, their scores are 10.0, 8.5, and 7.0 from first to third. If there is only one snack in that group, it receives the top score in the range.</p><p>That first 10.0 means it is currently first in your list. It is not a claim that the snack is objectively perfect.</p></aside>
+        <p>The tier lists you make in the app use these same scores to place each snack.</p>
+        <h2>Why can my scores change?</h2>
+        <p>Adding, removing, or reordering ratings changes the positions or size of a preference group. Scores can therefore change as your list grows, even if your opinion of a particular snack hasn't changed.</p>
+        <h2>Personal scores and community scores answer different questions.</h2>
+        <p>Your personal score reflects a snack's place in your own preferences. A community score summarizes ratings contributed by users. It can help you decide what to explore, but it doesn't predict exactly how you will feel about a snack.</p>
+        <p>Always consider the rating count alongside the score. A result based on a handful of ratings may change substantially as more people contribute. Snack Isle users are a self-selected community, not a representative survey of all snack buyers.</p>
+        <h2>“Most rated” doesn't mean “highest rated.”</h2>
+        <p>A most-rated list sorts by the number of ratings. A highest-rated list sorts by score. A familiar snack can attract lots of ratings without earning the highest score, while a less familiar snack may have a high score from a smaller group.</p>
+        <p>See this distinction in the <a href="most-rated-chips.html">December 2026 chip ratings snapshot</a>, which is ordered by rating count.</p>
+        <aside class="cta-box"><h2>Build a list that reflects your taste.</h2><p>Snack Isle is free on iPhone and Android.</p><div class="downloads"><a class="btn" href="https://apps.apple.com/us/app/snack-isle/id6791022824">Download for iPhone</a><a class="btn" href="https://play.google.com/store/apps/details?id=com.snackisle.app">Get it for Android</a></div></aside>
+        <p><a href="faq.html">More questions? Read the Snack Isle FAQ.</a></p>
+      </article>
+    </div>
   </main>
-  <footer><div class="wrap"><a href="/">Snack Isle home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></div></footer>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <a class="brand" href="/"><img src="/assets/logo/snack-isle-logo-96.png" width="32" height="32" alt="">Snack Isle</a>
+          <p>Rate snacks, rank them, share the list. Free on iPhone and Android.</p>
+        </div>
+        <nav class="footer-col" aria-labelledby="f-rank"><p class="footer-title" id="f-rank">Rankings</p><ul><li><a href="/#rankings">Head to head</a></li><li><a href="/how-rankings-work.html">How rankings work</a></li></ul></nav>
+        <nav class="footer-col" aria-labelledby="f-friends"><p class="footer-title" id="f-friends">Friends</p><ul><li><a href="/#friends">Feed</a></li></ul></nav>
+        <nav class="footer-col" aria-labelledby="f-q"><p class="footer-title" id="f-q">Questions</p><ul><li><a href="/faq.html">FAQ</a></li><li><a href="/support.html">Support</a></li><li><a href="/delete-account.html">Delete your account</a></li></ul></nav>
+        <nav class="footer-col" aria-labelledby="f-chips"><p class="footer-title" id="f-chips">Chips</p><ul><li><a href="/most-rated-chips.html">Chip report</a></li></ul></nav>
+      </div>
+      <div class="footer-legal">
+        <span>&copy; 2026 Snack Isle</span>
+        <span><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a></span>
+        <span>Product names and logos are trademarks of their owners</span>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
