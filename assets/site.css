@@ -212,8 +212,8 @@ td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
 .split.middle{align-items:center}
 
 /* App screen, cropped to the phone inside each store image (x 85-616, y 432-1515 of 700x1515) */
-.device{position:relative;flex:none;aspect-ratio:531/1083;overflow:hidden;border-radius:11.5% / 5.6%;box-shadow:0 30px 60px rgba(53,32,79,.25);background:var(--phone)}
-.device img{display:block;width:131.83%;max-width:none;height:auto;margin:-81.36% 0 0 -16.01%;border:0;border-radius:0;box-shadow:none;transform:none}
+.device{position:relative;flex:none;aspect-ratio:560/957;filter:drop-shadow(0 24px 30px rgba(53,32,79,.22))}
+.device img{display:block;width:100%;max-width:none;height:auto;margin:0;border:0;border-radius:0;box-shadow:none;transform:none}
 
 /* Hero */
 .hero{padding:56px 0 0;text-align:center}
@@ -263,7 +263,7 @@ td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
 .feature-card p{color:var(--muted);margin:0 0 24px}
 .crop{position:relative;height:320px;overflow:hidden;margin:auto -32px 0;background:var(--cream);display:grid;justify-items:center}
 .crop .device{width:280px;margin-top:32px}
-.crop.low .device{margin-top:-200px}
+.crop.low .device{margin-top:-170px}
 .crop::after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(180deg,rgba(253,246,232,0),var(--cream))}
 
 /* Questions */
@@ -332,7 +332,7 @@ td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
   .feature-card{padding:24px 24px 0}
   .crop{margin:auto -24px 0;height:280px}
   .crop .device{width:240px}
-  .crop.low .device{margin-top:-170px}
+  .crop.low .device{margin-top:-145px}
   .chip-panel{padding:20px}
   .chip-rows li{display:grid;grid-template-columns:24px 56px minmax(0,1fr);column-gap:12px;align-items:center}
   .chip-rows li::before,.chip-rows .thumb{grid-row:1/3}
