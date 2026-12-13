@@ -380,10 +380,13 @@ td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
 .r-sec{padding:88px 0}
 .r-sec h2{font-size:clamp(30px,3.6vw,44px);line-height:1.08;margin:0 0 16px}
 .band{background:var(--grain),var(--lilac);background-size:180px 180px,auto}
-.r-split{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:56px;align-items:start}
-.r-side{position:sticky;top:96px}
+.r-split{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:24px 56px;align-items:start}
+.r-split>.r-panel,.r-split>.takeaway{grid-column:2}
+.r-side{grid-row:1/span 2}
 .r-side p{color:var(--muted)}
-.r-side .takeaway{color:var(--ink);padding:20px 22px;border-radius:18px;background:var(--paper);border:1px solid var(--line)}
+.takeaway{padding:24px 28px;border-radius:24px;background:var(--paper);border:1px solid var(--line)}
+.takeaway p{margin:0;max-width:68ch}
+.takeaway p+p{margin-top:12px}
 .r-panel{border:1px solid var(--line);border-radius:28px;background:var(--paper);box-shadow:var(--shadow-sm);padding:8px 12px}
 .ranked,.compact{margin:0;border:0;background:none}
 .ranked thead,.compact thead{background:none}
@@ -405,13 +408,16 @@ td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
 .cat-card{padding:24px 24px 12px;border:1px solid var(--line);border-radius:24px;background:var(--paper);box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s}
 .cat-card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
 .cat-card h3{font-size:22px;margin:0 0 6px}
-.cat-note{font-size:14px;color:var(--muted);margin:0 0 4px;line-height:1.55}
+.cat-note{font-size:15px;color:var(--muted);margin:0 0 4px;line-height:1.55;max-width:60ch}
 .compact th,.compact td{padding:10px 8px;font-size:15px}
 .compact .chip-name .thumb{width:48px;height:48px;border-radius:12px}
 .compact .rank{width:28px;font-size:16px}
 .compact .score .val{font-size:17px;min-width:1.8em}
 .compact .score .bar{width:44px;height:6px}
-.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.pair-card>p{max-width:72ch}
+.pair .spread-list{columns:2;column-gap:48px}
+.pair .spread-list li{break-inside:avoid}
 .pair-card{padding:32px;border:1px solid var(--line);border-radius:28px;background:var(--paper);box-shadow:var(--shadow-sm)}
 .pair-card h2{font-size:clamp(24px,2.6vw,32px)}
 .pair-card>p{color:var(--muted)}
@@ -432,8 +438,9 @@ td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
 @media(prefers-reduced-motion:reduce){[data-enter]>.wrap>*,.score .bar{animation:none}}
 @media(max-width:900px){
   .r-hero-grid,.r-split{grid-template-columns:minmax(0,1fr);gap:40px}
-  .r-side{position:static}
-  .cat-grid,.pair,.method-cols{grid-template-columns:minmax(0,1fr)}
+  .r-split>.r-panel,.r-split>.takeaway,.r-side{grid-column:auto;grid-row:auto}
+  .cat-grid,.method-cols{grid-template-columns:minmax(0,1fr)}
+  .pair .spread-list{columns:1}
 }
 @media(max-width:560px){
   .r-hero-grid{padding:36px 0 40px}
@@ -459,4 +466,5 @@ td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
   .compact th,.compact td{padding:9px 5px;font-size:14px}
   .compact .chip-name .thumb{width:40px;height:40px}
   .pair-card{padding:24px 20px}
+  .takeaway{padding:20px}
 }
