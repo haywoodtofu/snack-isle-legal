@@ -217,10 +217,9 @@ td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
 
 /* Hero */
 .hero{padding:56px 0 0;text-align:center}
-.hero h1{font-size:clamp(46px,7.4vw,92px);line-height:1;letter-spacing:-.045em;margin:20px auto 20px;max-width:960px}
-/* Gold marker under the key phrase (third colour, used sparingly) */
-.hero h1 .accent{color:var(--purple);background:linear-gradient(180deg,transparent 74%,rgba(240,184,58,.6) 74%,rgba(240,184,58,.6) 92%,transparent 92%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .04em}
-.hero-lead{max-width:600px;margin:0 auto 28px;font-size:20px;line-height:1.55;color:var(--ink)}
+.hero h1{font-size:clamp(46px,7.4vw,92px);line-height:1;letter-spacing:-.045em;margin:20px auto 32px;max-width:960px}
+.hero h1 .accent{color:var(--purple)}
+.hero-lead{max-width:600px;margin:36px auto 0;font-size:20px;line-height:1.55;color:var(--ink)}
 /* Counts above the store badges: three plain figures, divided by hairlines */
 .counts{display:flex;justify-content:center;margin:0 auto 24px;padding:0}
 .counts>div{display:flex;flex-direction:column-reverse;padding:0 28px;border-left:1px solid var(--line-strong)}
