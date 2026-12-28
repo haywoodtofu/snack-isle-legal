@@ -94,10 +94,10 @@
     <section class="hero" aria-labelledby="hero-h">
       <div class="wrap">
         <h1 id="hero-h">Snack rating app for <span class="accent">you and friends</span></h1>
-        <dl class="counts" aria-label="Snack Isle so far, counted December 22, 2026">
-          <div><dt>people</dt><dd>972</dd></div>
-          <div><dt>snack ratings</dt><dd>20,545</dd></div>
-          <div><dt>snacks to rate</dt><dd>6,926</dd></div>
+        <dl class="counts" id="counts" aria-label="Snack Isle so far, counted December 28, 2026">
+          <div><dt>people</dt><dd data-count="people">997</dd></div>
+          <div><dt>snack ratings</dt><dd data-count="ratings">21,652</dd></div>
+          <div><dt>snacks to rate</dt><dd data-count="snacks">9,213</dd></div>
         </dl>
         <div class="stores" id="download">
           <a href="https://apps.apple.com/us/app/snack-isle/id6791022824?pt=129172414&amp;ct=home&amp;mt=8"><img src="/assets/logo/app-store-badge-en.svg" width="120" height="40" alt="Download on the App Store"></a>
@@ -270,6 +270,33 @@
         bar.classList.toggle("is-hidden", visible.size > 0);
       });
       ["download", "get"].forEach(function (id) { var el = document.getElementById(id); if (el) io.observe(el); });
+    })();
+
+    // Hero counts: the typed-in numbers stay unless current totals arrive
+    // within 4 seconds. One read-only call with the public key; it returns
+    // three totals and nothing else.
+    (function () {
+      var dl = document.getElementById("counts");
+      if (!dl || !window.fetch || !window.AbortController) return;
+      var ctl = new AbortController();
+      var timer = setTimeout(function () { ctl.abort(); }, 4000);
+      fetch("https://sqkuvryccqpncligbvaq.supabase.co/rest/v1/rpc/get_site_counts", {
+        method: "POST",
+        headers: { "apikey": "sb_publishable_x5JlgZwEykHKdha5VpfbUQ_vP0wLBoM", "Content-Type": "application/json" },
+        body: "{}",
+        credentials: "omit",
+        signal: ctl.signal
+      }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+        clearTimeout(timer);
+        if (!d) return;
+        var done = 0;
+        ["people", "ratings", "snacks"].forEach(function (k) {
+          var el = dl.querySelector('[data-count="' + k + '"]');
+          var n = d[k];
+          if (el && typeof n === "number" && isFinite(n) && n > 0) { el.textContent = n.toLocaleString("en-US"); done++; }
+        });
+        if (done === 3) dl.setAttribute("aria-label", "Snack Isle so far, live counts");
+      }).catch(function () {});
     })();
   </script>
 </body>
