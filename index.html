@@ -94,11 +94,130 @@
     <section class="hero" aria-labelledby="hero-h">
       <div class="wrap">
         <h1 id="hero-h">Snack rating app for <span class="accent">you and friends</span></h1>
-        <dl class="counts" id="counts" aria-label="Snack Isle so far, counted December 28, 2026">
-          <div><dt>people</dt><dd data-count="people">997</dd></div>
-          <div><dt>snack ratings</dt><dd data-count="ratings">21,652</dd></div>
-          <div><dt>snacks to rate</dt><dd data-count="snacks">9,213</dd></div>
+        <dl class="counts" id="counts" aria-label="Snack Isle so far, counted December 29, 2026">
+          <div><dt>people</dt><dd data-count="people">1,000</dd></div>
+          <div><dt>snack ratings</dt><dd data-count="ratings">21,906</dd></div>
+          <div><dt>snacks to rate</dt><dd data-count="snacks">9,262</dd></div>
         </dl>
+        <script>
+          // Hero counts. The typed-in numbers above are what search engines and
+          // visitors without JavaScript see. Here they count up from 0, and if
+          // current totals arrive within 4 seconds the count heads for those
+          // instead. One read-only call with the public key; it returns three
+          // totals and nothing else.
+          (function () {
+            var dl = document.getElementById("counts");
+            if (!dl) return;
+            var KEYS = ["people", "ratings", "snacks"];
+            var DUR = 1500, LATE = 500, MIN_LEFT = 300;
+            var still = !window.requestAnimationFrame || !window.matchMedia ||
+              window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+            var now = function () { return window.performance ? performance.now() : Date.now(); };
+            var fmt = function (n) { return Math.round(n).toLocaleString("en-US"); };
+            var ease = function (p) { return 1 - Math.pow(1 - p, 3); };
+            var items = KEYS.map(function (k) {
+              var el = dl.querySelector('[data-count="' + k + '"]');
+              var n = el ? parseInt(el.textContent.replace(/[^0-9]/g, ""), 10) : NaN;
+              return el && n > 0 ? { el: el, target: n, shown: n } : null;
+            }).filter(Boolean);
+            if (items.length !== KEYS.length) return;
+
+            // While counting, each number sits on top of an invisible copy of
+            // its final value, which holds the width and is what screen readers
+            // get. Afterwards the plain number goes back.
+            function open(it, from) {
+              it.el.textContent = "";
+              it.wide = document.createElement("span");
+              it.wide.className = "count-final";
+              it.wide.textContent = fmt(it.target);
+              it.run = document.createElement("span");
+              it.run.className = "count-run";
+              it.run.setAttribute("aria-hidden", "true");
+              it.el.appendChild(it.wide);
+              it.el.appendChild(it.run);
+              it.el.classList.add("is-counting");
+              show(it, from);
+            }
+            function show(it, n) { it.shown = n; it.run.textContent = fmt(n); }
+            function close(it) {
+              it.el.classList.remove("is-counting");
+              it.el.textContent = fmt(it.target);
+              it.shown = it.target;
+              it.wide = it.run = null;
+            }
+
+            // One curve for the whole count. A new target joins the same curve
+            // from wherever the number is, so there is no jump or restart.
+            var anim = null;
+            function animate(dur) {
+              var t0 = now();
+              items.forEach(function (it) { it.from = it.shown; });
+              anim = { t0: t0, dur: dur, e0: 0, e: 0 };
+              function frame() {
+                if (!anim) return;
+                var p = Math.min(1, (now() - anim.t0) / anim.dur), e = ease(p);
+                anim.e = e;
+                items.forEach(function (it) {
+                  if (!it.run) return;
+                  var k = anim.e0 < 1 ? (e - anim.e0) / (1 - anim.e0) : 1;
+                  show(it, it.from + (it.target - it.from) * k);
+                });
+                if (p < 1) requestAnimationFrame(frame);
+                else { anim = null; items.forEach(function (it) { if (it.run) close(it); }); }
+              }
+              requestAnimationFrame(frame);
+            }
+            function retarget(live) {
+              var t = now();
+              var left = anim ? anim.t0 + anim.dur - t : 0;
+              items.forEach(function (it, i) {
+                var n = live[i];
+                if (n === it.target) return;
+                it.target = n;
+                if (!it.run) return;
+                if (n < it.shown) close(it); // never count backwards
+                else it.wide.textContent = fmt(n);
+              });
+              if (anim && left >= MIN_LEFT) {
+                // Rejoin the running curve from here.
+                anim.e0 = anim.e; // where the numbers were last drawn
+                items.forEach(function (it) { it.from = it.shown; });
+              } else {
+                // The count is over or nearly over: count on briefly.
+                anim = null;
+                items.forEach(function (it) {
+                  var f = it.shown;
+                  if (it.run) close(it);
+                  if (it.target > f) open(it, f);
+                  else { it.el.textContent = fmt(it.target); it.shown = it.target; }
+                });
+                if (items.some(function (it) { return it.run; })) animate(LATE);
+              }
+            }
+
+            if (!still) { items.forEach(function (it) { open(it, 0); }); animate(DUR); }
+
+            if (!window.fetch || !window.AbortController) return;
+            var ctl = new AbortController();
+            var timer = setTimeout(function () { ctl.abort(); }, 4000);
+            fetch("https://sqkuvryccqpncligbvaq.supabase.co/rest/v1/rpc/get_site_counts", {
+              method: "POST",
+              headers: { "apikey": "sb_publishable_x5JlgZwEykHKdha5VpfbUQ_vP0wLBoM", "Content-Type": "application/json" },
+              body: "{}",
+              credentials: "omit",
+              signal: ctl.signal
+            }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+              clearTimeout(timer);
+              if (!d) return;
+              var live = KEYS.map(function (k) { return d[k]; });
+              if (!live.every(function (n) { return typeof n === "number" && isFinite(n) && n > 0; })) return;
+              live = live.map(Math.round);
+              if (still) items.forEach(function (it, i) { it.target = live[i]; it.el.textContent = fmt(live[i]); });
+              else retarget(live);
+              dl.setAttribute("aria-label", "Snack Isle so far, live counts");
+            }).catch(function () {});
+          })();
+        </script>
         <div class="stores" id="download">
           <a href="https://apps.apple.com/us/app/snack-isle/id6791022824?pt=129172414&amp;ct=home&amp;mt=8"><img src="/assets/logo/app-store-badge-en.svg" width="120" height="40" alt="Download on the App Store"></a>
           <a href="https://play.google.com/store/apps/details?id=com.snackisle.app&amp;referrer=utm_source%3Dsnackisleapp.com%26utm_medium%3Dwebsite%26utm_campaign%3Dhome"><img class="gp" src="/assets/logo/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play"></a>
@@ -270,33 +389,6 @@
         bar.classList.toggle("is-hidden", visible.size > 0);
       });
       ["download", "get"].forEach(function (id) { var el = document.getElementById(id); if (el) io.observe(el); });
-    })();
-
-    // Hero counts: the typed-in numbers stay unless current totals arrive
-    // within 4 seconds. One read-only call with the public key; it returns
-    // three totals and nothing else.
-    (function () {
-      var dl = document.getElementById("counts");
-      if (!dl || !window.fetch || !window.AbortController) return;
-      var ctl = new AbortController();
-      var timer = setTimeout(function () { ctl.abort(); }, 4000);
-      fetch("https://sqkuvryccqpncligbvaq.supabase.co/rest/v1/rpc/get_site_counts", {
-        method: "POST",
-        headers: { "apikey": "sb_publishable_x5JlgZwEykHKdha5VpfbUQ_vP0wLBoM", "Content-Type": "application/json" },
-        body: "{}",
-        credentials: "omit",
-        signal: ctl.signal
-      }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
-        clearTimeout(timer);
-        if (!d) return;
-        var done = 0;
-        ["people", "ratings", "snacks"].forEach(function (k) {
-          var el = dl.querySelector('[data-count="' + k + '"]');
-          var n = d[k];
-          if (el && typeof n === "number" && isFinite(n) && n > 0) { el.textContent = n.toLocaleString("en-US"); done++; }
-        });
-        if (done === 3) dl.setAttribute("aria-label", "Snack Isle so far, live counts");
-      }).catch(function () {});
     })();
   </script>
 </body>
